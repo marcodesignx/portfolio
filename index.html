@@ -5,8 +5,36 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Marco DesignX | Design Digital</title>
     <link rel="stylesheet" href="style.css">
+    <script>
+        (function () {
+            try {
+                if (window.matchMedia("(prefers-reduced-motion: reduce)").matches ||
+                    window.sessionStorage.getItem("mcdx-intro-seen") === "1") {
+                    document.documentElement.classList.add("intro-skip");
+                }
+            } catch (error) {}
+        })();
+    </script>
+    <noscript>
+        <style>.intro { display: none !important; }</style>
+    </noscript>
 </head>
 <body>
+    <div class="intro" id="intro" aria-hidden="true">
+        <div class="intro__inner">
+            <div class="intro__mark">
+                <span class="intro__letter">M</span>
+                <span class="intro__letter intro__letter--c">C</span>
+            </div>
+            <div class="intro__meta">
+                <span class="intro__line"></span>
+                <span class="intro__name">MARCO CAMARGO</span>
+            </div>
+        </div>
+    </div>
+
+    <canvas class="particles-bg" id="particlesBg" aria-hidden="true"></canvas>
+
     <header>
         <div class="logo">MARCO<span>DESIGNX</span></div>
 
@@ -173,13 +201,18 @@
         Respondo com um caminho claro para tirar o projeto do papel.
     </p>
 
-    <a href="mailto:seuemail@exemplo.com" class="botao botao-contato" data-i18n="contact.cta" data-reveal style="--reveal-delay: 260ms">
+    <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3w2gT1F5MV88bOcOWeJFmpaoCa6pbHOQ0uavCcT6eFwEA_g/viewform" class="botao botao-contato" data-i18n="contact.cta" data-reveal style="--reveal-delay: 260ms" target="_blank" rel="noopener noreferrer">
         ENTRAR EM CONTATO →
     </a>
 
     <div class="contato-rodape" data-reveal style="--reveal-delay: 340ms">
         <div class="contato-contato">
-            <a href="mailto:seuemail@exemplo.com">seuemail@exemplo.com</a>
+            <a href="https://docs.google.com/forms/d/e/1FAIpQLSe3w2gT1F5MV88bOcOWeJFmpaoCa6pbHOQ0uavCcT6eFwEA_g/viewform" class="contato-email" aria-label="Enviar e-mail" title="Enviar e-mail" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+                    <rect x="2" y="4" width="20" height="16" rx="2"></rect>
+                    <path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"></path>
+                </svg>
+            </a>
 
             <div class="social-links social-links--footer">
                 <a class="social-link" href="https://www.linkedin.com/in/marcocamargo38/" target="_blank" rel="noopener noreferrer" title="LinkedIn" aria-label="LinkedIn (abre em nova aba)" data-i18n-aria="social.linkedin">
